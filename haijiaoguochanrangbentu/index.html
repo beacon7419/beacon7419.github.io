@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角国产_海角国产原创影像社区_海角国产内容创作者平台</title>
+<meta name="description" content="海角国产是一个面向原创影像创作者的国产内容社区，提供作品展示、创作者访谈、主题合集与社区互动，记录本土影像表达的多样面貌。">
+<meta name="keywords" content="海角国产,原创影像,国产内容,创作者社区,影像合集">
+<meta name="author" content="海角国产">
+<meta property="og:title" content="海角国产_海角国产原创影像社区_海角国产内容创作者平台">
+<meta property="og:description" content="海角国产原创影像社区，聚合本土创作者作品、主题合集与社区讨论，呈现国产影像表达的多元可能。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.haijiaoguochang.example/">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-deep:#134a52;
+  --brand-soft:#e2f0f1;
+  --accent:#e0763c;
+  --accent-soft:#fbe9df;
+  --ink:#1c2b2e;
+  --ink-2:#42585d;
+  --ink-3:#6f868b;
+  --line:#d5e2e4;
+  --bg:#f5fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(19,74,82,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;min-height:68px;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:1px;
+  color:var(--brand);display:flex;align-items:center;gap:9px;white-space:nowrap;
+}
+.logo .dot{
+  width:11px;height:11px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand));
+  display:inline-block;flex:0 0 auto;
+}
+.nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.nav a{
+  padding:8px 13px;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .18s,color .18s;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.header-actions{display:flex;align-items:center;gap:10px}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;padding:8px 34px 8px 12px;border:1px solid var(--line);
+  border-radius:999px;background:#fff;color:var(--ink);font-size:.9rem;
+  transition:border-color .2s,width .2s,box-shadow .2s;font-family:inherit;
+}
+.search-box input:focus{
+  outline:none;border-color:var(--brand);width:210px;
+  box-shadow:0 0 0 3px rgba(31,111,120,.15);
+}
+.search-box .s-icon{
+  position:absolute;right:11px;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:.85rem;pointer-events:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;font-size:1.15rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(224,118,60,.16),transparent 65%),
+    radial-gradient(760px 400px at 6% 0%,rgba(31,111,120,.2),transparent 62%),
+    linear-gradient(180deg,#eef7f8,#f5fafb);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:44px;
+  align-items:center;padding:70px 0 74px;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.5vw,2.9rem);line-height:1.28;
+  font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{
+  margin-top:18px;font-size:1.06rem;color:var(--ink-2);max-width:36em;
+}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{
+  font-size:.82rem;padding:5px 13px;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+}
+.chip.accent{background:var(--accent-soft);border-color:#f3cdb6;color:#9a4a1a}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px 24px;border-radius:999px;font-size:.95rem;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,background .18s,color .18s,box-shadow .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,120,.24)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure .tag{
+  position:absolute;left:16px;bottom:16px;background:rgba(19,74,82,.82);
+  color:#fff;font-size:.82rem;padding:6px 14px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px;
+}
+.hero-stats div{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 15px;
+}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand);font-weight:800}
+.hero-stats span{font-size:.8rem;color:var(--ink-3)}
+
+/* ---------- section base ---------- */
+section{padding:74px 0}
+.sec-head{max-width:760px;margin-bottom:38px}
+.sec-kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:10px;
+}
+.sec-head h2{
+  font-size:clamp(1.5rem,2.6vw,2.05rem);line-height:1.35;
+  color:var(--brand-deep);font-weight:800;
+}
+.sec-head p{margin-top:12px;color:var(--ink-2);font-size:1rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- about / intro ---------- */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+.intro-text h3{font-size:1.18rem;color:var(--brand-deep);margin-bottom:12px;font-weight:700}
+.intro-text p{color:var(--ink-2);margin-bottom:14px}
+.pillars{display:grid;gap:14px}
+.pillar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.pillar:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#bcd6da}
+.pillar h3{font-size:1.02rem;color:var(--brand-deep);display:flex;align-items:center;gap:9px;font-weight:700}
+.pillar h3 .num{
+  font-size:.78rem;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:7px;padding:2px 8px;font-weight:700;
+}
+.pillar p{font-size:.93rem;color:var(--ink-2);margin-top:8px}
+
+/* ---------- filters ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:28px}
+.filter-btn{
+  padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.9rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;font-weight:500;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.filter-note{font-size:.85rem;color:var(--ink-3);margin-left:auto}
+
+/* ---------- cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6da}
+.card figure{overflow:hidden;position:relative}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;top:12px;left:12px;background:rgba(19,74,82,.85);color:#fff;
+  font-size:.74rem;padding:4px 11px;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.04rem;color:var(--brand-deep);line-height:1.5;font-weight:700}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-top:9px;flex:1}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:16px;padding-top:13px;border-top:1px dashed var(--line);gap:10px;
+}
+.card-foot .meta{font-size:.8rem;color:var(--ink-3)}
+.act-group{display:flex;gap:6px}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.8rem;padding:5px 11px;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:all .18s;display:inline-flex;align-items:center;gap:4px;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act-btn.liked{background:var(--accent-soft);border-color:#f3cdb6;color:#9a4a1a}
+.act-btn.saved{background:var(--brand-soft);border-color:#b9d6d9;color:var(--brand-deep)}
+.hidden-card{display:none !important}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-3);padding:40px 0;font-size:.95rem;
+}
+
+/* ---------- timeline / news ---------- */
+.timeline{position:relative;padding-left:26px;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding-bottom:32px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.tl-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.tl-item h3{font-size:1.03rem;color:var(--brand-deep);margin:6px 0 7px;font-weight:700}
+.tl-item p{font-size:.93rem;color:var(--ink-2)}
+
+/* ---------- highlight / quote ---------- */
+.highlight{
+  background:linear-gradient(135deg,var(--brand-deep),#1b6670);
+  color:#eef7f8;border-radius:20px;padding:44px 40px;
+  display:grid;grid-template-columns:1.4fr .6fr;gap:32px;align-items:center;
+}
+.highlight h2{color:#fff;font-size:clamp(1.3rem,2.2vw,1.75rem);line-height:1.45;font-weight:800}
+.highlight p{margin-top:14px;color:#c9e3e6;font-size:.98rem}
+.highlight .big-num{text-align:center}
+.highlight .big-num strong{
+  display:block;font-size:clamp(2.4rem,5vw,3.6rem);font-weight:800;color:#ffd9c2;line-height:1.1;
+}
+.highlight .big-num span{font-size:.88rem;color:#c9e3e6}
+
+/* ---------- faq ---------- */
+.faq-list{max-width:900px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:18px 48px 18px 20px;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  position:relative;font-family:inherit;line-height:1.55;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.25rem;color:var(--brand);transition:transform .25s;font-weight:400;
+}
+.faq-item.open .faq-q::after{content:"−";transform:translateY(-50%) rotate(180deg)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 20px;font-size:.94rem;color:var(--ink-2)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0f3a41;color:#bcd6da;padding:56px 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}
+.site-footer h3,.site-footer h4{color:#fff;font-size:1rem;margin-bottom:14px;font-weight:700}
+.site-footer p{font-size:.9rem;color:#a6c5c9}
+.site-footer ul li{margin-bottom:9px}
+.site-footer ul a{color:#bcd6da;font-size:.9rem;transition:color .18s}
+.site-footer ul a:hover{color:#ffd9c2}
+.footer-bottom{
+  margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
+  font-size:.82rem;color:#8fb2b7;
+}
+.share-row{display:flex;gap:9px;margin-top:16px;flex-wrap:wrap}
+.share-row button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  color:#d9ecee;border-radius:999px;padding:6px 14px;font-size:.82rem;cursor:pointer;
+  font-family:inherit;transition:background .18s;
+}
+.share-row button:hover{background:rgba(255,255,255,.2)}
+.share-row button:focus-visible{outline:2px solid #ffd9c2;outline-offset:2px}
+
+/* ---------- toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#0f3a41;color:#eef7f8;padding:11px 22px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;
+  z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.24);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(19,74,82,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding:52px 0 56px}
+  .hero-figure{order:-1}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .intro-grid{grid-template-columns:1fr;gap:28px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .highlight{grid-template-columns:1fr;text-align:center}
+  section{padding:60px 0}
+}
+@media (max-width:768px){
+  .header-inner{min-height:60px;flex-wrap:wrap}
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    gap:4px;padding:10px 0 16px;border-top:1px solid var(--line);margin-top:8px;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 12px;font-size:.96rem}
+  .header-actions{order:3}
+  .search-box input{width:130px}
+  .search-box input:focus{width:160px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .card-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  section{padding:50px 0}
+  .highlight{padding:32px 24px;border-radius:16px}
+  .sec-head{margin-bottom:28px}
+  .filter-note{margin-left:0;width:100%}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%}
+  .wrap{padding:0 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="海角国产 首页"><span class="dot" aria-hidden="true"></span>海角国产</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于社区</a>
+      <a href="#works">作品合集</a>
+      <a href="#themes">主题方向</a>
+      <a href="#journal">社区动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+        <input type="search" id="siteSearch" placeholder="搜索作品或主题" autocomplete="off">
+        <span class="s-icon" aria-hidden="true">⌕</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1 id="heroTitle">海角国产，让本土原创影像<em>被看见</em></h1>
+        <p class="lead">海角国产是一个以原创影像为核心的国产内容社区。我们记录来自不同城市的创作者，用镜头讲述日常、记录手艺、描摹风景，把散落在生活里的表达汇聚成可持续生长的国产影像图景。</p>
+        <div class="hero-meta">
+          <span class="chip accent">原创影像</span>
+          <span class="chip">创作者社区</span>
+          <span class="chip">主题合集</span>
+          <span class="chip">内容共建</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览作品合集</a>
+          <a class="btn btn-ghost" href="#about">了解海角国产</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>386</strong><span>位入驻创作者</span></div>
+          <div><strong>1,240+</strong><span>部原创短片</span></div>
+          <div><strong>62</strong><span>个主题策划</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=70" alt="海角国产社区创作者在城市夜色中使用摄影机记录原创影像" loading="eager" width="1000" height="750">
+        <figcaption class="tag">海角国产 · 创作者现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">About Haijiao</span>
+        <h2 id="aboutTitle">关于海角国产：一个认真对待本土表达的内容社区</h2>
+        <p>从最初的兴趣小组，到如今的原创影像社区，海角国产始终把「真实、具体、可交流」放在内容筛选的第一位。我们更关心作品是否说清楚了一件事，而不是它是否足够热闹。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-text">
+          <h3>从记录出发，让国产原创影像持续生长</h3>
+          <p>海角国产的名字来自对边界的想象：海角是视线的尽头，也是新的出发地。社区里的作品多数取景于普通的街区、工坊、港口与山野，创作者用稳定而克制的镜头，把日常里容易被忽略的细节留下来。我们希望这些作品能在海角国产被完整地看见，而不是被压缩成几秒的碎片。</p>
+          <p>在选题上，海角国产鼓励创作者进入现场：去菜市场听摊主讲一天的节奏，去老厂区看设备如何被重新使用，去沿海小城记录一场季节性的迁徙。每部作品都会经过内容说明与画面完整度两轮判断，确保观众点开之后，得到的是可读的叙事，而不是空泛的标题。</p>
+          <p>社区同时提供创作笔记与后期答疑。很多创作者第一次来到海角国产时只有一段素材，经过选题梳理与结构建议，最终完成了一部可对外发布的作品。我们相信，国产影像的丰富度不取决于设备，而取决于是否有人愿意认真注视。</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <h3><span class="num">01</span>原创优先</h3>
+            <p>海角国产仅收录创作者本人完成的影像作品，提交时需附拍摄说明与创作时间，从源头保证内容可追溯。</p>
+          </article>
+          <article class="pillar">
+            <h3><span class="num">02</span>主题聚合</h3>
+            <p>按城市、手艺、日常、自然等方向组织合集，让观众沿着兴趣找到同类作品，也让创作者被更准确地推荐。</p>
+          </article>
+          <article class="pillar">
+            <h3><span class="num">03</span>温和交流</h3>
+            <p>评论区以具体讨论为主，鼓励指出画面与叙事中的细节，避免无信息的情绪表达，保持社区氛围的可读性。</p>
+          </article>
+          <article class="pillar">
+            <h3><span class="num">04</span>长期存档</h3>
+            <p>作品发布后进入海角国产的长期档案，按年份与主题归档，方便创作者回顾自己的创作路径与风格变化。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="alt-bg" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Works</span>
+        <h2 id="worksTitle">海角国产作品合集：本期精选六部原创影像</h2>
+        <p>以下作品由社区编辑与创作者共同推荐，涵盖城市日常、手艺记录与自然观察三个方向。点击标签可快速筛选，喜欢与收藏会即时保存在当前页面。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="filter-btn active" data-filter="all">全部作品</button>
+        <button class="filter-btn" data-filter="city">城市日常</button>
+        <button class="filter-btn" data-filter="craft">手艺记录</button>
+        <button class="filter-btn" data-filter="nature">自然观察</button>
+        <span class="filter-note" id="filterNote">当前显示 6 部作品</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="city">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=65" alt="海角国产城市日常作品中的清晨街道路口与骑车上班的人" loading="lazy" width="800" height="500">
+            <span class="badge">城市日常</span>
+          </figure>
+          <div class="card-body">
+            <h3>《早班之前》—— 一座城市醒来的四十分钟</h3>
+            <p>跟随三位早班工作者，从凌晨四点半的公交场站到六点的早餐铺，记录城市在正式运转前的安静段落。全片以固定机位为主，保留环境声。</p>
+            <div class="card-foot">
+              <span class="meta">林屿 · 2026</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="128" aria-pressed="false">♡ <span>128</span></button>
+                <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=65" alt="海角国产手艺记录作品中陶艺创作者在工作台前修整器形" loading="lazy" width="800" height="500">
+            <span class="badge">手艺记录</span>
+          </figure>
+          <div class="card-body">
+            <h3>《一遍又一遍》—— 手工拉坯的第十二年</h3>
+            <p>镜头贴着工作台移动，记录一位陶艺创作者从揉泥到入窑的完整流程。作品没有旁白，依靠手部动作与器物摩擦声建立节奏。</p>
+            <div class="card-foot">
+              <span class="meta">周砚 · 2026</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="96" aria-pressed="false">♡ <span>96</span></button>
+                <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=65" alt="海角国产自然观察作品中的海岸线与远处礁石在日光下延伸" loading="lazy" width="800" height="500">
+            <span class="badge">自然观察</span>
+          </figure>
+          <div class="card-body">
+            <h3>《潮线》—— 一段海岸的四季变化</h3>
+            <p>同一机位、同一焦段，在十二个月里重复拍摄同一段海岸线。潮水、植被与礁石的变化构成作品的全部叙事，适合安静观看。</p>
+            <div class="card-foot">
+              <span class="meta">南禾 · 2026</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="203" aria-pressed="false">♡ <span>203</span></button>
+                <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=65" alt="海角国产城市日常作品中的高架桥车流与傍晚天光形成对比" loading="lazy" width="800" height="500">
+            <span class="badge">城市日常</span>
+          </figure>
+          <div class="card-body">
+            <h3>《桥上与桥下》—— 高架两侧的两种时间</h3>
+            <p>作品把镜头对准同一座高架桥的上与下：桥上通勤、桥下散步。两条动线在剪辑中交替出现，呈现同一空间里不同的生活速度。</p>
+            <div class="card-foot">
+              <span class="meta">陈序 · 2026</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="57" aria-pressed="false">♡ <span>57</span></button>
+                <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=800&q=65" alt="海角国产手艺记录作品中木工在光线明亮的作坊里打磨木料" loading="lazy" width="800" height="500">
+            <span class="badge">手艺记录</span>
+          </figure>
+          <div class="card-body">
+            <h3>《木屑落下》—— 一把椅子的三十七道工序</h3>
+            <p>从选料到上蜡，作品完整呈现一把木椅的制作过程，并把老师傅的口述穿插其中。观众能在细节里看到手艺的耐心与取舍。</p>
+            <div class="card-foot">
+              <span class="meta">顾原 · 2026</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="141" aria-pressed="false">♡ <span>141</span></button>
+                <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=65" alt="海角国产自然观察作品中的山间雾气与层叠树林在清晨浮现" loading="lazy" width="800" height="500">
+            <span class="badge">自然观察</span>
+          </figure>
+          <div class="card-body">
+            <h3>《入山》—— 一条林间小路的雨季样本</h3>
+            <p>创作者在雨季连续进入同一条林间小路，记录雾气、水流与植被的变化。作品强调现场收音，保留了雨滴落在不同叶面上的层次。</p>
+            <div class="card-foot">
+              <span class="meta">叶青 · 2026</span>
+              <div class="act-group">
+                <button class="act-btn like-btn" data-count="174" aria-pressed="false">♡ <span>174</span></button>
+                <button class="act-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">该标签下暂无作品，试试其他分类，或使用顶部搜索继续浏览海角国产的内容。</p>
+    </div>
+  </section>
+
+  <!-- THEMES -->
+  <section id="themes" aria-labelledby="themesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Directions</span>
+        <h2 id="themesTitle">主题方向：海角国产正在推进的三个长期计划</h2>
+        <p>比起追逐短期热点，海角国产更愿意把资源投入到可以持续数年的方向上。以下三个计划在 2026 年继续开放征集，创作者可按主题投递成片或创作提案。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="pillars">
+          <article class="pillar">
+            <h3><span class="num">A</span>城市切片计划</h3>
+            <p>以街区为单位，记录城市中正在消失或正在形成的空间。海角国产希望每个街区都有一部属于自己的短片，而不是只有统一的城市宣传画面。</p>
+          </article>
+          <article class="pillar">
+            <h3><span class="num">B</span>手艺在场计划</h3>
+            <p>聚焦仍在坚持手工流程的从业者，强调工序完整与口述记录。作品需保留关键步骤，不回避重复与缓慢，让观看本身成为对时间的尊重。</p>
+          </article>
+          <article class="pillar">
+            <h3><span class="num">C</span>海岸线观察计划</h3>
+            <p>沿海岸线展开的长周期拍摄，鼓励固定机位与季节对比。海角国产会为入选作品提供归档与展映支持，帮助创作者完成跨年度的记录。</p>
+          </article>
+        </div>
+        <div class="intro-text">
+          <h3>为什么用「计划」而不是「比赛」</h3>
+          <p>比赛强调排名，计划强调积累。海角国产把主题征集设计为长期项目，创作者可以在不同时间提交同一主题下的不同作品，形成自己的观察序列。编辑团队会在每季度整理一次进展，把已完成的作品归入对应档案，并邀请创作者写下简短的创作说明。</p>
+          <p>这种安排让创作者不必在截止日期前赶工，也让观众能沿着时间线看到变化。很多参与计划的创作者反馈，正因为没有排名压力，才愿意花更长时间等待一场合适的天气，或者重新拍一次不满意的镜头。</p>
+          <p>2026 年的三个计划共收到 210 余份提案，其中 68 部已完成并上线。海角国产会在年底做一次整体回顾，把同一主题下风格不同的作品放在一起，呈现国产影像在具体议题上的多样回答。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHT -->
+  <section aria-label="社区数据概览" style="padding-top:0">
+    <div class="wrap">
+      <div class="highlight">
+        <div>
+          <h2>每一条完整的观看，都是对创作者的回应</h2>
+          <p>海角国产的后台不统计夸张的播放数字，只关心作品是否被完整看完。2026 年截至目前，社区作品的平均完播率为 61%，创作者收到的有效评论中，超过七成包含具体的画面或叙事反馈。</p>
+        </div>
+        <div class="big-num">
+          <strong>61%</strong>
+          <span>平均完播率</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" class="alt-bg" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Journal</span>
+        <h2 id="journalTitle">社区动态：海角国产近期的编辑记录与创作者消息</h2>
+        <p>这里汇总社区近期的策展安排、创作者进度与线下交流信息，方便关注海角国产的观众了解内容背后的进展。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>「城市切片」第六期完成归档</h3>
+          <p>本期共收录 9 部街区块短片，覆盖老城区、港口与新建社区三种形态。编辑为每部作品补充了拍摄位置与观察角度说明，方便观众对照观看。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>创作者周砚完成陶艺系列第三部</h3>
+          <p>《一遍又一遍》之后，周砚继续以工作台为固定机位，记录不同器形在窑变中的差异。第三部预计在明年一月上线，海角国产将同步开放创作笔记。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>海岸线观察计划新增两处固定机位</h3>
+          <p>新增机位分别位于南北两段海岸，均由当地创作者长期维护。海角国产为机位提供统一的拍摄参数建议，减少季节对比时的画面差异。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>社区开放「创作笔记」公开专栏</h3>
+          <p>创作者可在作品页附加笔记，说明选题来源、设备选择与剪辑取舍。上线首月已有 40 余位创作者参与，笔记内容成为许多新观众的入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">关于海角国产的常见问题</h2>
+        <p>如果你第一次来到海角国产，下面这些问题可能对你有帮助。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角国产收录什么样的作品？</button>
+          <div class="faq-a"><p>海角国产以原创影像为主，优先收录有完整叙事或明确观察对象的短片，包括城市日常、手艺记录、自然观察等方向。提交时需说明拍摄时间、地点与创作意图，便于编辑判断内容的完整度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向海角国产提交作品或提案？</button>
+          <div class="faq-a"><p>可在作品合集页选择对应主题，按照页面提示提交成片链接与说明文档。尚未拍摄的提案请注明预计完成时间，编辑会在两周内回复是否纳入当期计划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品在社区内会被长期保存吗？</button>
+          <div class="faq-a"><p>会。海角国产为每部作品建立长期档案，按年份与主题归档。创作者可随时更新创作笔记或补充说明，档案页面会保留历次版本记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">评论区的讨论规则是什么？</button>
+          <div class="faq-a"><p>社区鼓励围绕画面、声音与叙事展开具体讨论，避免人身攻击与无信息刷屏。若评论偏离作品本身，编辑会折叠处理并提示补充具体内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角国产会举办线下交流吗？</button>
+          <div class="faq-a"><p>会以小型放映与创作对谈为主，通常与主题计划的阶段性归档同步进行。活动信息会提前发布在社区动态中，创作者可申请参与分享。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>海角国产</h3>
+        <p>海角国产是一个专注本土原创影像的内容社区，记录城市、手艺与自然的真实片段，让国产影像表达被完整地看见。</p>
+        <div class="share-row">
+          <button id="copyLink" type="button">复制本页链接</button>
+          <button id="shareBtn" type="button">分享给朋友</button>
+          <button id="joinBtn" type="button">投稿入口</button>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于社区</a></li>
+          <li><a href="#works">作品合集</a></li>
+          <li><a href="#themes">主题方向</a></li>
+          <li><a href="#journal">社区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#works">城市日常</a></li>
+          <li><a href="#works">手艺记录</a></li>
+          <li><a href="#works">自然观察</a></li>
+          <li><a href="#themes">城市切片计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#faq">提交问题</a></li>
+          <li><a href="#themes">主题征集</a></li>
+          <li><a href="#journal">近期动态</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角国产 · 原创影像社区</span>
+      <span>内容以实际展示为准，页面信息更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角国产",
+  "alternateName":"海角国产原创影像社区",
+  "url":"https://www.haijiaoguochang.example/",
+  "description":"海角国产是一个面向原创影像创作者的国产内容社区，提供作品展示、创作者访谈、主题合集与社区互动。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海角国产",
+    "url":"https://www.haijiaoguochang.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haijiaoguochang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.setAttribute('aria-label','展开导航菜单');
+        }
+      });
+    });
+  }
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(span){
+        span.textContent = liked ? (base + 1) : base;
+      }
+      showToast(liked ? '已标记喜欢，感谢你的回应' : '已取消喜欢');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到当前浏览列表' : '已取消收藏');
+    });
+  });
+
+  /* filter */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      if(match){
+        card.classList.remove('hidden-card');
+        visible++;
+      }else{
+        card.classList.add('hidden-card');
+      }
+    });
+    if(filterNote){
+      filterNote.textContent = '当前显示 ' + visible + ' 部作品';
+    }
+    if(emptyTip){
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  /* search filter */
+  var searchInput = document.getElementById('siteSearch');
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      var q = searchInput.value.trim().toLowerCase();
+      var visible = 0;
+      cards.forEach(function(card){
+        var text = card.textContent.toLowerCase();
+        var match = q === '' || text.indexOf(q) !== -1;
+        if(match){
+          card.classList.remove('hidden-card');
+          visible++;
+        }else{
+          card.classList.add('hidden-card');
+        }
+      });
+      if(filterNote){
+        filterNote.textContent = q === ''
+          ? '当前显示 ' + visible + ' 部作品'
+          : '搜索「' + searchInput.value.trim() + '」，匹配 ' + visible + ' 部作品';
+      }
+      if(emptyTip){
+        emptyTip.style.display = visible === 0 ? 'block' : 'none';
+      }
+    });
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){
+        e.preventDefault();
+        var q = searchInput.value.trim();
+        showToast(q ? '正在为你筛选「' + q + '」相关作品' : '请输入作品名或主题关键词');
+        var works = document.getElementById('works');
+        if(works){ works.scrollIntoView({behavior:'smooth'}); }
+      }
+    });
+  }
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          var oq = other.querySelector('.faq-q');
+          var oa = other.querySelector('.faq-a');
+          if(oq) oq.setAttribute('aria-expanded','false');
+          if(oa) oa.style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('本页链接已复制，可粘贴分享'); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      }else{
+        fallback();
+      }
+    });
+  }
+
+  /* share */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: document.title,
+        text: '海角国产 · 原创影像社区',
+        url: window.location.href
+      };
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      }else{
+        showToast('可复制本页链接，分享给同样关注原创影像的朋友');
+      }
+    });
+  }
+
+  /* join / submit entry */
+  var joinBtn = document.getElementById('joinBtn');
+  if(joinBtn){
+    joinBtn.addEventListener('click', function(){
+      showToast('投稿入口已开启：请在作品合集页选择主题后提交说明');
+      var works = document.getElementById('works');
+      if(works){ works.scrollIntoView({behavior:'smooth'}); }
+    });
+  }
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 460){
+        toTop.classList.add('show');
+      }else{
+        toTop.classList.remove('show');
+      }
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* recalc open faq height on resize */
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
