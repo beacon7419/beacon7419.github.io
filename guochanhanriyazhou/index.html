@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产韩日亚洲美州欧洲综在线_全网影视综艺在线观看_国产韩日欧美亚洲综合平台</title>
+<meta name="description" content="国产韩日亚洲美州欧洲综在线平台，汇聚国产、韩日、欧美及亚洲各地影视综艺内容，提供在线点播、专题推荐与高清观看体验，覆盖多元剧集与精选节目。">
+<meta name="keywords" content="国产韩日亚洲美州欧洲综在线,影视综艺在线,国产剧,韩日剧,欧美综艺,亚洲影视">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4b3cff;
+  --brand-deep:#2a1fa8;
+  --brand-soft:#ecebff;
+  --accent:#ff5c8a;
+  --ink:#1a1b2e;
+  --ink-2:#4a4c66;
+  --line:#e3e4f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,35,90,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.18rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.5px;white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:11px;height:11px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.main-nav{margin-left:auto;display:flex;gap:.3rem;flex-wrap:wrap}
+.main-nav a{
+  padding:.42rem .78rem;border-radius:999px;color:var(--ink-2);
+  font-size:.93rem;transition:.25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);outline:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-deep);
+  border:none;border-radius:10px;padding:.5rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 0%, #dedbff 0%, transparent 62%),
+    radial-gradient(760px 400px at 92% 22%, #ffe1eb 0%, transparent 60%),
+    linear-gradient(160deg,#f4f4ff 0%,#f7f8fc 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.65rem,3.6vw,2.7rem);
+  line-height:1.32;font-weight:800;letter-spacing:-.5px;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{margin-top:1rem;color:var(--ink-2);max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  border:1px solid transparent;border-radius:12px;padding:.72rem 1.35rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:.25s;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(75,60,255,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn:focus-visible{outline:3px solid #b9b3ff;outline-offset:2px}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.83rem;color:var(--ink-2)}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:0 22px 48px rgba(40,35,120,.18)}
+.hero-art .float-card{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.8rem;font-weight:600;
+  color:var(--ink-2);display:flex;align-items:center;gap:.5rem;max-width:78%;
+}
+.hero-art .float-card b{color:var(--brand-deep)}
+
+/* ---------- section shell ---------- */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-label{
+  font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.55rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.7vw,2rem);line-height:1.4;font-weight:800}
+.sec-head p{margin-top:.7rem;color:var(--ink-2)}
+
+/* ---------- region cards ---------- */
+.region-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.region-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;transition:.28s;position:relative;overflow:hidden;
+}
+.region-card::after{
+  content:"";position:absolute;inset:auto -30% -60% auto;width:150px;height:150px;
+  background:radial-gradient(circle,var(--brand-soft),transparent 70%);opacity:.7;
+}
+.region-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfcaff}
+.region-card h3{font-size:1.06rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.5rem}
+.region-card h3 span{
+  width:26px;height:26px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+.region-card p{color:var(--ink-2);font-size:.92rem;position:relative;z-index:1}
+
+/* ---------- filter + cards ---------- */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(75,60,255,.24)}
+.chip:focus-visible{outline:3px solid #b9b3ff;outline-offset:2px}
+.show-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.show-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);transition:.28s;display:flex;flex-direction:column;
+}
+.show-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.show-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.show-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.show-body .meta{font-size:.76rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+.show-body h3{font-size:1.02rem;line-height:1.45}
+.show-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.show-foot{display:flex;align-items:center;gap:.6rem;margin-top:.3rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#ffe9f0;border-color:var(--accent);color:#d62c62}
+.fav-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:3px solid #b9b3ff;outline-offset:2px}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- trends ---------- */
+.trend-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+.trend-list{display:flex;flex-direction:column;gap:1rem}
+.trend-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;
+  display:flex;gap:1rem;transition:.25s;
+}
+.trend-item:hover{border-color:#cfcaff;box-shadow:var(--shadow)}
+.trend-item .num{
+  font-weight:800;color:var(--brand);font-size:1.1rem;min-width:2rem;
+}
+.trend-item h3{font-size:.97rem;margin-bottom:.2rem}
+.trend-item p{font-size:.87rem;color:var(--ink-2)}
+.trend-poster img{border-radius:18px;box-shadow:var(--shadow)}
+.trend-poster figcaption{font-size:.82rem;color:var(--ink-2);margin-top:.6rem;text-align:center}
+
+/* ---------- about / faq ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-text h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin-bottom:.9rem;line-height:1.4}
+.about-text p{color:var(--ink-2);margin-bottom:.9rem}
+.about-text ul{display:grid;gap:.55rem;margin-top:.6rem}
+.about-text li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+.about-text li::before{content:"◆";color:var(--brand);font-size:.7rem;margin-top:.45rem}
+.about-img img{border-radius:20px;box-shadow:var(--shadow)}
+.faq{display:flex;flex-direction:column;gap:.8rem;max-width:58rem;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid #b9b3ff;outline-offset:-3px}
+.faq-q .icon{transition:.3s;color:var(--brand);font-weight:800}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#7a63ff);
+  border-radius:24px;color:#fff;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.25rem,2.8vw,1.85rem);margin-bottom:.6rem}
+.cta p{color:#e4e2ff;font-size:.95rem;max-width:34em}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta .btn-primary:hover{background:#f0eeff;color:var(--brand-deep)}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:160px;padding:.75rem 1rem;border-radius:12px;border:none;
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.cta-form input:focus{outline:3px solid #b9b3ff}
+
+/* ---------- footer ---------- */
+.site-footer{background:#191a2e;color:#c9cadd;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p{font-size:.87rem;color:#9fa1bb;line-height:1.8}
+.site-footer a{font-size:.87rem;color:#b4b6cd;display:block;padding:.16rem 0;transition:.2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b8da8;
+}
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#191a2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(75,60,255,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+.to-top:focus-visible{outline:3px solid #b9b3ff;outline-offset:2px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-art{order:-1;max-width:560px}
+  .region-grid{grid-template-columns:repeat(2,1fr)}
+  .show-grid{grid-template-columns:repeat(2,1fr)}
+  .trend-wrap{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;margin-left:0;flex-direction:column;gap:.15rem;
+    padding:.6rem 0 .3rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.6rem .8rem}
+  .region-grid,.show-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-art .float-card{position:static;margin-top:.9rem;max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>国产韩日亚洲美州欧洲综在线</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#regions">区域内容</a>
+      <a href="#shows">精选推荐</a>
+      <a href="#trends">热播观察</a>
+      <a href="#about">平台介绍</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">多区域影视综艺 · 一站式在线观看</span>
+        <h1 id="heroTitle">国产韩日亚洲美州欧洲综在线，<em>让每一次观看都找到归属</em></h1>
+        <p class="lead">从国产现实题材剧集，到韩日高分剧与欧美季播综艺，国产韩日亚洲美州欧洲综在线以区域化内容组织方式，把不同文化背景下的影视综艺节目梳理成清晰的观看线索，方便你在一个平台上完成筛选、收藏与追更。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shows">浏览精选内容</a>
+          <a class="btn btn-ghost" href="#regions">查看区域分类</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6+</strong><span>区域内容板块</span></div>
+          <div><strong>1280+</strong><span>在线节目条目</span></div>
+          <div><strong>24h</strong><span>专题持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="国产韩日亚洲美州欧洲综在线平台首页展示的影视综艺观看场景" loading="eager" width="900" height="600">
+        <div class="float-card"><b>今日推荐</b>· 亚洲综艺精选合辑已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGIONS -->
+  <section id="regions" aria-labelledby="regionsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-label">Regional Library</div>
+        <h2 id="regionsTitle">按区域浏览：国产、韩日、亚洲、美州与欧洲综在线内容如何划分</h2>
+        <p>平台以文化圈与制播体系为依据划分内容区域，让国产韩日亚洲美州欧洲综在线的内容组织更贴近真实观看习惯。每个区域板块都配有独立的标签体系与更新节奏，便于长期追看。</p>
+      </div>
+      <div class="region-grid">
+        <article class="region-card">
+          <h3><span>国</span>国产剧集与本土综艺</h3>
+          <p>聚焦现实题材、都市情感与传统文化类节目，国产板块强调叙事完整度与生活质感，适合希望从本土视角切入的观众长期追看。</p>
+        </article>
+        <article class="region-card">
+          <h3><span>韩</span>韩国剧集与季播综艺</h3>
+          <p>韩国内容以强情节节奏与成熟的综艺工业体系见长，国产韩日亚洲美州欧洲综在线将其划分为剧集、观察类综艺和音乐竞演三个子标签。</p>
+        </article>
+        <article class="region-card">
+          <h3><span>日</span>日本剧集与生活纪实</h3>
+          <p>日本板块侧重生活流叙事、美食纪实与治愈系短剧，节奏舒缓，适合碎片时间观看，平台为其设置了单独的更新提醒入口。</p>
+        </article>
+        <article class="region-card">
+          <h3><span>亚</span>亚洲多地合制内容</h3>
+          <p>涵盖东南亚与南亚地区的剧集与旅行综艺，强调地域文化差异与合制特色，是国产韩日亚洲美州欧洲综在线中增长较快的板块之一。</p>
+        </article>
+        <article class="region-card">
+          <h3><span>美</span>美洲剧集与真人秀</h3>
+          <p>美洲内容以季播真人秀、类型剧和纪录节目为主，平台按播出季整理条目，方便观众按时间线补齐往季节目的观看顺序。</p>
+        </article>
+        <article class="region-card">
+          <h3><span>欧</span>欧洲剧集与文艺综艺</h3>
+          <p>欧洲板块覆盖多语种剧集、舞台艺术与人文纪录，题材偏向作者表达，国产韩日亚洲美州欧洲综在线为其配置了双语简介与制作背景说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWS -->
+  <section id="shows" aria-labelledby="showsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-label">Curated Picks</div>
+        <h2 id="showsTitle">精选内容：国产韩日亚洲美州欧洲综在线的当季推荐清单</h2>
+        <p>以下条目由编辑按区域与题材交叉筛选，点击标签可快速切换区域，收藏与点赞状态会即时反馈，帮助你建立个人追看清单。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按区域筛选内容">
+        <button class="chip active" data-region="all">全部</button>
+        <button class="chip" data-region="国产">国产</button>
+        <button class="chip" data-region="韩日">韩日</button>
+        <button class="chip" data-region="亚洲">亚洲</button>
+        <button class="chip" data-region="美州">美州</button>
+        <button class="chip" data-region="欧洲">欧洲</button>
+      </div>
+      <div class="show-grid" id="showGrid">
+        <article class="show-card" data-region="国产">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="国产都市现实题材剧集《长街灯火》的宣传画面" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <div class="meta">国产 · 都市现实</div>
+            <h3>长街灯火</h3>
+            <p>以老城区改造为背景，讲述三代人在街区变迁中的选择与和解，台词生活化，群像刻画扎实，是国产板块近期口碑较稳的作品。</p>
+            <div class="show-foot">
+              <button class="like-btn" data-count="36">♡ 36</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-region="韩日">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="韩国季播观察类综艺《周末观察室》的节目现场画面" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <div class="meta">韩日 · 观察综艺</div>
+            <h3>周末观察室</h3>
+            <p>韩国观察类综艺的代表形态，以多机位记录与演播室点评双线推进，节奏明快，适合周末连续观看。</p>
+            <div class="show-foot">
+              <button class="like-btn" data-count="52">♡ 52</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-region="韩日">
+          <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=700&q=70" alt="日本生活纪实节目《晨间食记》中的料理与餐桌画面" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <div class="meta">韩日 · 生活纪实</div>
+            <h3>晨间食记</h3>
+            <p>围绕清晨餐桌展开的日本纪实节目，每集记录一户人家的早餐与日常，画面安静，适合作为晨间背景内容。</p>
+            <div class="show-foot">
+              <button class="like-btn" data-count="28">♡ 28</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-region="亚洲">
+          <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=700&q=70" alt="亚洲多地合制旅行综艺《南行慢车》中的铁路沿线风景" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <div class="meta">亚洲 · 旅行综艺</div>
+            <h3>南行慢车</h3>
+            <p>多地合制的旅行慢综艺，以铁路为线索串联东南亚城市，镜头语言克制，文化观察多于任务设计。</p>
+            <div class="show-foot">
+              <button class="like-btn" data-count="41">♡ 41</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-region="美州">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="美洲季播真人秀《城市竞速》的户外任务现场" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <div class="meta">美州 · 季播真人秀</div>
+            <h3>城市竞速</h3>
+            <p>美洲季播真人秀的典型结构，以城市地标任务推进赛程，剪辑节奏紧凑，适合喜欢强冲突叙事的观众。</p>
+            <div class="show-foot">
+              <button class="like-btn" data-count="33">♡ 33</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-region="欧洲">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=700&q=70" alt="欧洲舞台艺术综艺《幕间时刻》的剧院演出画面" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <div class="meta">欧洲 · 舞台艺术</div>
+            <h3>幕间时刻</h3>
+            <p>聚焦欧洲剧院与音乐厅后台的舞台艺术节目，每期跟拍一位创作者，呈现排练到登台的完整过程。</p>
+            <div class="show-foot">
+              <button class="like-btn" data-count="19">♡ 19</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>该区域暂未上线推荐条目，可切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- TRENDS -->
+  <section id="trends" aria-labelledby="trendsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-label">Watch Report</div>
+        <h2 id="trendsTitle">热播观察：国产韩日亚洲美州欧洲综在线的观看趋势解读</h2>
+        <p>结合近期条目浏览与收藏数据，整理出值得关注的几个变化方向，供观众安排观看顺序时参考。</p>
+      </div>
+      <div class="trend-wrap">
+        <div class="trend-list">
+          <article class="trend-item">
+            <div class="num">01</div>
+            <div>
+              <h3>国产现实题材更受长线追看</h3>
+              <p>都市现实类剧集的平均追看周数明显高于其他题材，观众更愿意在固定时段连续观看，评论区讨论也更集中于人物选择。</p>
+            </div>
+          </article>
+          <article class="trend-item">
+            <div class="num">02</div>
+            <div>
+              <h3>韩日观察综艺成为周末首选</h3>
+              <p>观察类与生活纪实类节目在周末的打开率走高，单集时长适中、内容节奏轻松，是国产韩日亚洲美州欧洲综在线里完成度较高的放松型内容。</p>
+            </div>
+          </article>
+          <article class="trend-item">
+            <div class="num">03</div>
+            <div>
+              <h3>亚洲合制内容吸引跨区域观众</h3>
+              <p>多地合制的旅行与美食节目正在积累稳定观众，观众对地域文化细节的关注度提升，平台已为相关条目补充背景简介。</p>
+            </div>
+          </article>
+          <article class="trend-item">
+            <div class="num">04</div>
+            <div>
+              <h3>欧美季播节目补齐往季需求上升</h3>
+              <p>美州与欧洲板块的往季点击量增长明显，按播出季整理的条目结构让补看路径更清晰，收藏行为也更集中。</p>
+            </div>
+          </article>
+        </div>
+        <figure class="trend-poster">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="国产韩日亚洲美州欧洲综在线热播观察专题的观影氛围图" loading="lazy" width="800" height="560">
+          <figcaption>热播观察专题每周更新一次，梳理各区域条目的观看与收藏变化。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container about-grid">
+      <div class="about-text">
+        <div class="sec-label">About Platform</div>
+        <h2 id="aboutTitle">关于国产韩日亚洲美州欧洲综在线</h2>
+        <p>这是一个以区域为组织逻辑的影视综艺内容平台，把国产、韩日、亚洲、美州与欧洲综在线内容放在同一套标签体系下，减少跨区域查找时的信息断点。平台不做单纯的条目堆叠，而是为每个区域补充题材说明、更新节奏与观看建议。</p>
+        <p>内容呈现以可读性为先：简介控制在合理长度，图片说明与节目内容保持一致，筛选、收藏与点赞的状态变化都有明确反馈。对于长期追看的观众，收藏清单会保留区域标签，便于回到原来的观看线索。</p>
+        <ul>
+          <li>区域标签与题材标签交叉筛选，定位更精准</li>
+          <li>条目简介与图片说明保持上下文一致</li>
+          <li>支持收藏与点赞，建立个人观看清单</li>
+          <li>常见问题给出使用路径，减少初次上手成本</li>
+        </ul>
+      </div>
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="国产韩日亚洲美州欧洲综在线平台内容整理与观看体验的展示画面" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <div class="sec-label">FAQ</div>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>围绕国产韩日亚洲美州欧洲综在线的使用方式，整理了几条高频疑问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台的内容区域是如何划分的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>国产韩日亚洲美州欧洲综在线按制播体系与文化圈划分为国产、韩日、亚洲、美州、欧洲五个主要板块，每个板块下再按剧集、综艺、纪实等题材细分，筛选时会同时保留区域与题材两个维度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会保留多久？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏与点赞状态在当前浏览器会话中即时生效，用于建立临时的个人观看清单。切换区域标签后状态不会丢失，刷新页面后恢复初始展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么某些区域筛选后没有内容？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>推荐清单按当期更新节奏轮换，部分区域在特定时段可能暂无条目。切换其他区域标签即可继续浏览，更新后的条目会重新出现在清单中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上浏览体验如何？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，导航在窄屏下折叠为菜单按钮，内容卡片自动转为单列排列，图片按容器宽度等比缩放，不需要横向拖动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何推荐一部作品？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可在页面底部的投稿入口填写常用邮箱，平台会按区域与题材整理投稿内容。推荐时建议说明所属区域与看点方向，便于编辑归档。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">订阅国产韩日亚洲美州欧洲综在线的更新提醒</h2>
+          <p>留下邮箱，获取各区域条目的更新摘要与专题推荐，每周一封，不打扰日常观看节奏。</p>
+        </div>
+        <form class="cta-form" id="joinForm">
+          <input type="email" id="joinEmail" placeholder="请输入邮箱地址" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>国产韩日亚洲美州欧洲综在线</h3>
+        <p>以区域为线索组织国产、韩日、亚洲、美州与欧洲综在线内容，提供清晰的筛选、收藏与专题推荐体验。</p>
+      </div>
+      <div>
+        <h3>内容区域</h3>
+        <a href="#regions">国产剧集与综艺</a>
+        <a href="#regions">韩日剧集与综艺</a>
+        <a href="#regions">亚洲合制内容</a>
+        <a href="#regions">美洲季播节目</a>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <a href="#shows">精选推荐</a>
+        <a href="#trends">热播观察</a>
+        <a href="#about">平台介绍</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>关注更新</h3>
+        <a href="#join">订阅更新提醒</a>
+        <a href="#shows">收藏清单</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国产韩日亚洲美州欧洲综在线 · 内容仅作展示与推荐</span>
+      <span>多区域影视综艺在线浏览</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国产韩日亚洲美州欧洲综在线",
+  "url":"https://example.com/",
+  "description":"国产韩日亚洲美州欧洲综在线平台，汇聚国产、韩日、欧美及亚洲各地影视综艺内容，提供在线点播、专题推荐与高清观看体验。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* filter chips */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#showGrid .show-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var region = chip.getAttribute('data-region');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (region === 'all' || card.getAttribute('data-region') === region);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.hidden = visible > 0;
+    });
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = base + (liked ? 1 : 0);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* favorite buttons */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* subscribe form */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = joinEmail.value.trim();
+    if(!val || val.indexOf('@') < 1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，更新摘要将发送至你的邮箱');
+    joinForm.reset();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
